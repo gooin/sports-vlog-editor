@@ -167,6 +167,12 @@ npx skills add gooin/sports-vlog-editor
 
 ---
 
+## 社区衍生项目 / Community Projects
+
+- **Windows 桌面版（GUI App）**：[frhfeng/sports-vlog-editor-Windows](https://github.com/frhfeng/sports-vlog-editor-Windows) — 基于本项目改写的 PySide6 Windows 桌面客户端，提供可拖拽 HUD 画布、Open-Meteo 天气组件、总距离进度条、9 比例封面与 Garmin Connect 直连。
+
+---
+
 ## License
 
 [MIT](./LICENSE)
